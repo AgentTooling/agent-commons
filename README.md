@@ -1,5 +1,13 @@
 # Agent Commons
 
+> [!IMPORTANT]
+> **Archived.** This umbrella is no longer maintained. Every toolkit it
+> pinned lives on as its own repository in the
+> [AgentTooling](https://github.com/AgentTooling) organization, each with its
+> own install prompt and releases: install toolkits individually from their
+> READMEs. Existing tags (up to `v4.2.1`) and the install prompts that pin
+> them keep working.
+
 **One canonical source, every coding-agent harness.**
 
 Agent Commons is an umbrella workspace for a family of reusable AI-agent
