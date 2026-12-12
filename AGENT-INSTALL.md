@@ -22,7 +22,7 @@ project, including its `.gitignore`. What a project commits is written later
 by the skills themselves: the `DOX.md` tree and root `AGENTS.md` / `CLAUDE.md` /
 `.gemini/settings.json` anchors, `.goal-ledger/` records, `compose-helper.*`, generated agentic tests.
 
-Source remote: `https://github.com/jpbaking/agent-commons` (its submodules pin
+Source remote: `https://github.com/AgentTooling/agent-commons` (its submodules pin
 known-good revisions of all five toolkits). If the user named a fork, mirror,
 enterprise host, SSH remote, or tag, substitute it everywhere below.
 
@@ -38,11 +38,11 @@ embed, or print credentials. Do not use elevated privileges.
 
 | Toolkit | Skills installed | Global rule file | Pointer-block marker | Extras beyond the standard copy |
 | --- | --- | --- | --- | --- |
-| [dox](https://github.com/jpbaking/dox) | `dox-init`, `dox-child`, `dox-audit`, `dox-fix`, `dox-remap`, `dox-upgrade` | `dox.md` | `<!-- dox:global-rule -->` | rule self-gates on a DOX root; `dox-init` bundles the framework `DOX.md` in `assets/`; project anchors are written later by the skills, never by this install |
-| [goal-ledger](https://github.com/jpbaking/goal-ledger) | `goal-ledger`, `goal-ledger-execute`, `goal-ledger-resume`, `goal-ledger-status`, `goal-ledger-abandon` | `goal-ledger.md` | `<!-- goal-ledger:global-rule -->` | rule self-gates on `.goal-ledger/`; survey stops on an unfinished legacy `.tmp-agent-scratch/MASTER-PLAN.md` |
-| [agentic-tests](https://github.com/jpbaking/agentic-tests) | `agentic-unit-test`, `agentic-mutation-check`, `agentic-refactor`, `agentic-test-update`, `agentic-test-clean`, `agentic-coverage-report` | *(none — skills only)* | *(none)* | no rule and no pointer block; do not invent one |
-| [playwright-fieldkit](https://github.com/jpbaking/playwright-fieldkit) | `pw-playwright-fieldkit` | `pw-playwright-fieldkit.md` | `<!-- playwright-fieldkit:global-rule -->` | `~/.agents/skills/pw-playwright-fieldkit/` is always installed as the single scripts runtime; optional npm + browser setup |
-| [compose-helper](https://github.com/jpbaking/compose-helper) | `compose-helper` | `compose-helper.md` | `<!-- compose-helper:global-rule -->` | the wrapper scripts are bundled in the skill's `assets/`; the skill adds them to a project later, on request |
+| [dox](https://github.com/AgentTooling/dox) | `dox-init`, `dox-child`, `dox-audit`, `dox-fix`, `dox-remap`, `dox-upgrade` | `dox.md` | `<!-- dox:global-rule -->` | rule self-gates on a DOX root; `dox-init` bundles the framework `DOX.md` in `assets/`; project anchors are written later by the skills, never by this install |
+| [goal-ledger](https://github.com/AgentTooling/goal-ledger) | `goal-ledger`, `goal-ledger-execute`, `goal-ledger-resume`, `goal-ledger-status`, `goal-ledger-abandon` | `goal-ledger.md` | `<!-- goal-ledger:global-rule -->` | rule self-gates on `.goal-ledger/`; survey stops on an unfinished legacy `.tmp-agent-scratch/MASTER-PLAN.md` |
+| [agentic-tests](https://github.com/AgentTooling/agentic-tests) | `agentic-unit-test`, `agentic-mutation-check`, `agentic-refactor`, `agentic-test-update`, `agentic-test-clean`, `agentic-coverage-report` | *(none — skills only)* | *(none)* | no rule and no pointer block; do not invent one |
+| [playwright-fieldkit](https://github.com/AgentTooling/playwright-fieldkit) | `pw-playwright-fieldkit` | `pw-playwright-fieldkit.md` | `<!-- playwright-fieldkit:global-rule -->` | `~/.agents/skills/pw-playwright-fieldkit/` is always installed as the single scripts runtime; optional npm + browser setup |
+| [compose-helper](https://github.com/AgentTooling/compose-helper) | `compose-helper` | `compose-helper.md` | `<!-- compose-helper:global-rule -->` | the wrapper scripts are bundled in the skill's `assets/`; the skill adds them to a project later, on request |
 
 ## 1. Confirm scope — required, before anything else
 
@@ -87,13 +87,13 @@ fails instead of hanging.
      `GIT_TERMINAL_PROMPT=0 git clone --depth 1 --recurse-submodules --shallow-submodules [--branch <tag>] <remote> <tmp>/agent-commons`.
      Each toolkit is then at `<tmp>/agent-commons/<toolkit>/`, at the revision
      this umbrella vouches for. Submodule URLs point at
-     `https://github.com/jpbaking/<toolkit>`; on a mirror or enterprise host
+     `https://github.com/AgentTooling/<toolkit>`; on a mirror or enterprise host
      whose submodules live elsewhere, use the next option instead.
    - **Latest per toolkit:** for each selected toolkit, check access with
      `git ls-remote`, then
      `GIT_TERMINAL_PROMPT=0 git clone --depth 1 [--branch <tag>] <toolkit-remote> <tmp>/<toolkit>`
      (or the `gh repo clone … -- --depth 1` equivalent). The default
-     toolkit remote is `https://github.com/jpbaking/<toolkit>`.
+     toolkit remote is `https://github.com/AgentTooling/<toolkit>`.
 3. If the user points you at an existing Agent Commons clone, use it
    read-only as the staging area — run `git submodule update --init` first if
    any selected toolkit directory is empty, and do not delete it in step 7.

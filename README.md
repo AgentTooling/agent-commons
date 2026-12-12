@@ -9,9 +9,9 @@ and a merge-aware agent install contract that works identically across
 Code**, **Google Gemini CLI**, **Cline**, and **OpenCode**.
 
 Every toolkit here follows the external
-[Portable Agent Authoring](https://github.com/jpbaking/portable-agent-authoring)
+[Portable Agent Authoring](https://github.com/AgentTooling/portable-agent-authoring)
 guides — in particular
-[Agent toolkit repositories](https://github.com/jpbaking/portable-agent-authoring/blob/main/agent-toolkit-repositories.md),
+[Agent toolkit repositories](https://github.com/AgentTooling/portable-agent-authoring/blob/main/agent-toolkit-repositories.md),
 the de facto standard for building and installing a toolkit. Family-specific
 additions are in [docs/conventions.md](./docs/conventions.md):
 
@@ -36,11 +36,11 @@ additions are in [docs/conventions.md](./docs/conventions.md):
 
 | Submodule | What it gives your agent |
 |---|---|
-| [dox](https://github.com/jpbaking/dox) | A `DOX.md` documentation-tree framework: precise project context, walked root-to-leaf before every edit |
-| [goal-ledger](https://github.com/jpbaking/goal-ledger) | A git-tracked execution record for multi-phase work: crash recovery, handoff, branch isolation, safe squash |
-| [agentic-tests](https://github.com/jpbaking/agentic-tests) | A disciplined test engineer: behavior-locking unit tests, mutation checks, frozen-suite refactoring |
-| [playwright-fieldkit](https://github.com/jpbaking/playwright-fieldkit) | Hands and eyes on the web: crawl, debug, record, and test live sites via deterministic Playwright scripts |
-| [compose-helper](https://github.com/jpbaking/compose-helper) | A safe `docker compose` wrapper plus the rules that stop agents from wiping volumes or hanging on logs |
+| [dox](https://github.com/AgentTooling/dox) | A `DOX.md` documentation-tree framework: precise project context, walked root-to-leaf before every edit |
+| [goal-ledger](https://github.com/AgentTooling/goal-ledger) | A git-tracked execution record for multi-phase work: crash recovery, handoff, branch isolation, safe squash |
+| [agentic-tests](https://github.com/AgentTooling/agentic-tests) | A disciplined test engineer: behavior-locking unit tests, mutation checks, frozen-suite refactoring |
+| [playwright-fieldkit](https://github.com/AgentTooling/playwright-fieldkit) | Hands and eyes on the web: crawl, debug, record, and test live sites via deterministic Playwright scripts |
+| [compose-helper](https://github.com/AgentTooling/compose-helper) | A safe `docker compose` wrapper plus the rules that stop agents from wiping volumes or hanging on logs |
 
 Each submodule is an independent repository with its own releases; this
 umbrella pins known-good revisions of all five.
@@ -50,7 +50,7 @@ umbrella pins known-good revisions of all five.
 Clone with submodules:
 
 ```sh
-git clone --recurse-submodules https://github.com/jpbaking/agent-commons.git
+git clone --recurse-submodules https://github.com/AgentTooling/agent-commons.git
 # or, in an existing clone:
 git submodule update --init
 ```
@@ -62,7 +62,7 @@ your coding agent, or install several at once with this umbrella's
 ```
 Install Agent Commons toolkits. Using git with my existing credentials (do not
 download raw files or archives), clone
-https://github.com/jpbaking/agent-commons at tag v4.2.0 with --depth 1
+https://github.com/AgentTooling/agent-commons at tag v4.2.0 with --depth 1
 --recurse-submodules --shallow-submodules into a new temporary directory
 outside any project. Then read AGENT-INSTALL.md from that clone and follow it
 exactly. Ask me which toolkits and which harnesses before installing anything,
@@ -97,5 +97,5 @@ docs/                      # umbrella user guides
   installing toolkits into your projects
 - [Conventions](./docs/conventions.md) — family-specific additions to the
   external guides, and how to add a toolkit to the family
-- [Agent toolkit repositories](https://github.com/jpbaking/portable-agent-authoring/blob/main/agent-toolkit-repositories.md)
+- [Agent toolkit repositories](https://github.com/AgentTooling/portable-agent-authoring/blob/main/agent-toolkit-repositories.md)
   — the external standard for building a toolkit and its install contract

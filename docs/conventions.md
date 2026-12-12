@@ -1,17 +1,17 @@
 # Conventions
 
 Every toolkit in this family follows the external
-[Portable Agent Authoring](https://github.com/jpbaking/portable-agent-authoring)
+[Portable Agent Authoring](https://github.com/AgentTooling/portable-agent-authoring)
 guides. They are authoritative; this page does not restate them:
 
-- [Agent toolkit repositories](https://github.com/jpbaking/portable-agent-authoring/blob/main/agent-toolkit-repositories.md)
+- [Agent toolkit repositories](https://github.com/AgentTooling/portable-agent-authoring/blob/main/agent-toolkit-repositories.md)
   — repository layout, the agent-guided `AGENT-INSTALL.md` contract
   (git-only acquisition, survey, install, rule pointers, legacy cleanup,
   validate, report, update, uninstall), global destinations, marker-guarded
   blocks, the README install prompt, security posture, testing, and the
   release checklist. Start new contracts from its
-  [template](https://github.com/jpbaking/portable-agent-authoring/blob/main/templates/AGENT-INSTALL.md).
-- [Universal skills, rules, and workflows](https://github.com/jpbaking/portable-agent-authoring/blob/main/universal-agent-authoring.md)
+  [template](https://github.com/AgentTooling/portable-agent-authoring/blob/main/templates/AGENT-INSTALL.md).
+- [Universal skills, rules, and workflows](https://github.com/AgentTooling/portable-agent-authoring/blob/main/universal-agent-authoring.md)
   — skill portability rules, the `AGENTS.md` / `CLAUDE.md` /
   `.gemini/settings.json` / `.claude/skills` layout, and per-harness details
   for `agy`, Codex, Claude Code, Gemini CLI, Cline, and OpenCode.
@@ -63,14 +63,14 @@ These go beyond, or pin down choices left open by, the external guides.
 ## Adding a toolkit to the family
 
 1. Build the toolkit to the
-   [Agent toolkit repositories](https://github.com/jpbaking/portable-agent-authoring/blob/main/agent-toolkit-repositories.md)
+   [Agent toolkit repositories](https://github.com/AgentTooling/portable-agent-authoring/blob/main/agent-toolkit-repositories.md)
    guide and its checklist, plus the additions above. Automate what you can
    (goal-ledger's `tests/` and CI mirror check, and playwright-fieldkit's
    `npm test` self-test, are the reference examples).
 2. Register it as a submodule:
 
    ```sh
-   git submodule add https://github.com/jpbaking/<toolkit>.git <toolkit>
+   git submodule add https://github.com/AgentTooling/<toolkit>.git <toolkit>
    git commit -m "Add <toolkit> submodule"
    ```
 

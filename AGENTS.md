@@ -1,7 +1,7 @@
 # Agent Commons repository instructions
 
 This umbrella and every toolkit in it follow the
-[Portable Agent Authoring](https://github.com/jpbaking/portable-agent-authoring)
+[Portable Agent Authoring](https://github.com/AgentTooling/portable-agent-authoring)
 guides; *Agent toolkit repositories* is the authoritative standard for toolkit
 layout and install contracts. Family-specific additions are in
 `docs/conventions.md`.

@@ -3,7 +3,7 @@
 ## Cloning the umbrella
 
 ```sh
-git clone --recurse-submodules https://github.com/jpbaking/agent-commons.git agent-commons
+git clone --recurse-submodules https://github.com/AgentTooling/agent-commons.git agent-commons
 cd agent-commons
 ```
 
@@ -37,7 +37,7 @@ Claude Code, Gemini CLI, Cline, or OpenCode. The general shape:
 
 ```
 Install <toolkit>. Using git with my existing credentials (do not download raw
-files or archives), clone https://github.com/jpbaking/<toolkit> at tag <tag>
+files or archives), clone https://github.com/AgentTooling/<toolkit> at tag <tag>
 with --depth 1 into a new temporary directory outside any project. Then read
 AGENT-INSTALL.md from that clone and follow it exactly. Merge with—never
 blindly overwrite—any existing global instruction files, ask me which
@@ -63,7 +63,7 @@ report:
 ```
 Install Agent Commons toolkits. Using git with my existing credentials (do not
 download raw files or archives), clone
-https://github.com/jpbaking/agent-commons at tag v4.2.0 with --depth 1
+https://github.com/AgentTooling/agent-commons at tag v4.2.0 with --depth 1
 --recurse-submodules --shallow-submodules into a new temporary directory
 outside any project. Then read AGENT-INSTALL.md from that clone and follow it
 exactly. Ask me which toolkits and which harnesses before installing anything,

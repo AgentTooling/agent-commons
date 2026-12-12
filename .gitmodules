@@ -1,15 +1,15 @@
 [submodule "dox"]
 	path = dox
-	url = https://github.com/jpbaking/dox.git
+	url = https://github.com/AgentTooling/dox.git
 [submodule "compose-helper"]
 	path = compose-helper
-	url = https://github.com/jpbaking/compose-helper.git
+	url = https://github.com/AgentTooling/compose-helper.git
 [submodule "goal-ledger"]
 	path = goal-ledger
-	url = https://github.com/jpbaking/goal-ledger.git
+	url = https://github.com/AgentTooling/goal-ledger.git
 [submodule "agentic-tests"]
 	path = agentic-tests
-	url = https://github.com/jpbaking/agentic-tests.git
+	url = https://github.com/AgentTooling/agentic-tests.git
 [submodule "playwright-fieldkit"]
 	path = playwright-fieldkit
-	url = https://github.com/jpbaking/playwright-fieldkit.git
+	url = https://github.com/AgentTooling/playwright-fieldkit.git
